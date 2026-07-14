@@ -1,0 +1,31 @@
+# Entorno virtual
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Base de datos generada
+fim_database.db
+
+# Logs
+*.log
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node modules & build files
+node_modules/
+dashboard/node_modules/
+dist/
+dashboard/dist/
+
+# Test directories
+test_dir/
+

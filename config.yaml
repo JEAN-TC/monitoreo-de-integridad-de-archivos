@@ -1,0 +1,41 @@
+monitor:
+  # Directorios a monitorear
+  paths:
+    - "/home/jeantc/Desktop"
+    - "/home/jeantc/Downloads"
+    - "/home/jeantc/CI"
+    - "/home/jeantc/Descargas"
+    - "/home/jeantc/Documents"
+    - "/home/jeantc/antigravity"
+    - "/home/jeantc/Proyectos/monitor-de-integridad-de-archivos/test_dir"
+
+  # Patrones de archivos a excluir
+  exclude_patterns:
+    - "*.pyc"
+    - "__pycache__"
+    - "*.swp"
+    - "*.tmp"
+    - ".git"
+    - "*.log"
+
+  # Extensiones a monitorear (vacío = todas)
+  include_extensions: []
+
+  # Intervalo de baseline scan en segundos
+  scan_interval: 60
+
+  # Calcular hash de archivos mayores a este tamaño (MB) solo con metadata
+  max_hash_size_mb: 100
+
+server:
+  host: "localhost"
+  port: 8765
+
+database:
+  path: "fim_database.db"
+
+alerts:
+  # Niveles: INFO, WARNING, CRITICAL
+  min_level: "INFO"
+  # Máximo de alertas en memoria para el dashboard
+  max_history: 500

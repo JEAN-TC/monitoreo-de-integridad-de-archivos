@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:wght@600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg:       #f4f4f2;
+  --white:    #ffffff;
+  --black:    #0a0a0a;
+  --gray-1:   #1a1a1a;
+  --gray-2:   #404040;
+  --gray-3:   #767676;
+  --gray-4:   #b0b0b0;
+  --gray-5:   #d8d8d8;
+  --gray-6:   #eeeeee;
+  --border:   #e2e2e2;
+  --border-2: #c8c8c8;
+
+  --critical: #c0392b;
+  --warning:  #b7860b;
+  --info:     #767676;
+  --ok:       #1a7a4a;
+}
+
+html, body { height: 100%; }
+
+body {
+  background: var(--bg);
+  color: var(--black);
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 13px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root { min-height: 100vh; }
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 3px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--gray-5); border-radius: 99px; }
+
+::selection { background: var(--black); color: var(--white); }
